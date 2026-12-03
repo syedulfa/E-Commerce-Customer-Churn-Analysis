@@ -1,4 +1,4 @@
-# 🛒 Customer Churn Analysis
+# 🛒E-Commerce Customer Churn Analysis
 
 An end-to-end Customer Churn Analysis project developed using **Excel, SQL and Power BI**. This project transforms raw customer data into meaningful business insights through data cleaning, SQL queries, and interactive dashboards to identify customer churn patterns, understand customer behaviour, evaluate retention trends, and support data-driven business decisions.
 
